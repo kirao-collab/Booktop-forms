@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>BookTop Forms</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, hwb(278 91% 3%), hsl(271, 15%, 61%));
+        }
+
+        .formulario {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 36px;
+            color: hwb(277 9% 84%);
+        }
+
+        label {
+            font-size: 20px;
+            color: hsl(275, 21%, 23%);
+        }
+
+        input[type="text"] {
+            font-size: 18px;
+            padding: 10px;
+            margin: 8px 0;
+            width: 250px;
+            border: 2px solid hsl(271, 16%, 65%);
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input[type="text"]:focus {
+            border-color: rgb(122, 88, 145);
+            box-shadow: 0 0 8px hwb(268 22% 57%);
+        }
+
+        input[type="submit"] {
+            margin-top: 15px;
+            font-size: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgb(183, 147, 204), rgb(127, 107, 146));
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="formulario">
+        <h2>BookTop Forms</h2>
+
+        <form id="booktop-formulario">
+            
+            <label for="firstName">Primeiro Nome:</label><br>
+            <input type="text" id="firstName" name="firstName"><br>
+
+            <label for="lastName">Sobrenome:</label><br>
+            <input type="text" id="lastName" name="lastName"><br><br>
+
+            <input type="submit" value="Adicionar">
+        </form> 
+    </div>
+</body>
+</html>

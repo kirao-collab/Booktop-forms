@@ -1,0 +1,84 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#ece9f7;
+    }
+    
+    header{
+    background:#7b6cf6;
+    color:white;
+    padding:20px;
+    text-align:center;
+    }
+    
+    .logo{
+    color:#7b6cf6;
+    }
+    
+    .center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    }
+    
+    .login-box{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    width:300px;
+    text-align:center;
+    }
+    
+    input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+    }
+    
+    .btn{
+    background:#7b6cf6;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    }
+    
+    .container{
+    padding:30px;
+    }
+    
+    .livros{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    }
+    
+    .card{
+    background:white;
+    width:150px;
+    padding:10px;
+    border-radius:8px;
+    text-align:center;
+    text-decoration:none;
+    color:black;
+    }
+    
+    .card img{
+    width:100%;
+    border-radius:5px;
+    }
+    
+    .livro-detalhe{
+    display:flex;
+    gap:30px;
+    padding:40px;
+    }
+    
+    .livro-detalhe img{
+    width:200px;
+    }
+    
